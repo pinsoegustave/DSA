@@ -1,3 +1,12 @@
+//************************************************************
+//                     Pinsoe Gustave
+//                       Program #8
+//                     Due 12/08/2026
+//  This file contains merge sort methods that creates subarrays
+//     from a given array, sorts the numbers and merges the
+//      subarrays back together with a full sorted array.
+//************************************************************
+
 public class MergeSort {
 
     public void merge(int[] array, int left, int mid, int right, int[] temp) {
